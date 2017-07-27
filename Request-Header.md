@@ -2,11 +2,9 @@ Welcome to the SSU-Golang-252-Chat wiki!
 
 **Common header for any request which came from UI**:
 
-`{header:`
-
-`{`
-
-`"type" : "yourType",`
+`{header:
+{
+"type" : "yourType",`
 
 `"command" : "yourCommand",`
 
