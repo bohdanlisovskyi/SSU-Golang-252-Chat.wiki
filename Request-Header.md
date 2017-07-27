@@ -36,19 +36,3 @@ Command should be named according to action, e.g. in message service header will
 `}`
 
 it means that its message came from UI and it should be sent.
-
-**The registry structure**
-
-```
-UserName string `json:"user_name"`
-Password string `json:"password"`
-NickName string `json:"nick_name"`
-```
-
-
-**The auth structure**
-
-```
-UserName string `json:"user_name"`
-Password string `json:"password"`
-```
