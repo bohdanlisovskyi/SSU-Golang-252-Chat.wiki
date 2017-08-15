@@ -12,7 +12,7 @@ Welcome to the SSU-Golang-252-Chat wiki!
   }
 }
 ```
-Values for `type` should be: "message" (for messageService), "authorization" (for authorization service), "contact" (for contact menagement service), "setting" (for setting management service).
+Values for `type` should be: "message" (for messageService),"register" (for registration service), "auth" (for authorization service), "contact" (for contact menagement service), "setting" (for setting management service).
 Command should be named according to action, e.g. in message service header will be:
 
 ```
